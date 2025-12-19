@@ -613,7 +613,7 @@ class FuturisticGUI:
                 
                 # Listen for response
                 self.add_message("JARVIS", "🎤 Listening for confirmation...", "assistant")
-                response = voice_system.listen()
+                response = voice_system.listen_once(timeout=10)
                 
                 if response:
                     response_lower = response.lower().strip()

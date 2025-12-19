@@ -18,8 +18,9 @@ SMART_URL_MAP = {
     'tweet': 'twitter.com',
     'linkedin': 'linkedin.com',
     'li': 'linkedin.com',
-    'whatsapp': 'web.whatsapp.com',
-    'wa': 'web.whatsapp.com',
+    # WhatsApp: DESKTOP APP ONLY - web URLs disabled
+    # 'whatsapp': 'DISABLED - use desktop app',
+    # 'wa': 'DISABLED - use desktop app',
     'telegram': 'web.telegram.org',
     'tg': 'web.telegram.org',
     'snapchat': 'web.snapchat.com',
@@ -193,7 +194,8 @@ SMART_URL_MAP = {
 # Platform-specific messaging URLs
 MESSAGING_URLS = {
     'messenger': 'messenger.com',
-    'whatsapp': 'web.whatsapp.com',
+    # WhatsApp: DESKTOP APP ONLY - web disabled
+    # 'whatsapp': 'DISABLED',
     'instagram': 'instagram.com/direct',
     'linkedin': 'linkedin.com/messaging',
     'twitter': 'twitter.com/messages',

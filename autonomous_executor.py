@@ -191,7 +191,8 @@ class AutonomousExecutor:
                 'twitter': 'twitter.com',
                 'x': 'twitter.com',
                 'linkedin': 'linkedin.com',
-                'whatsapp': 'web.whatsapp.com',
+                # WhatsApp: DESKTOP APP ONLY - web disabled
+                # 'whatsapp': 'DISABLED',
                 'gmail': 'gmail.com',
                 'youtube': 'youtube.com',
                 'reddit': 'reddit.com',
