@@ -136,7 +136,11 @@ class VoiceSystemAdvanced:
                 if current_frame < len(recording):
                     recent_audio = recording[max(0, current_frame - 1600):current_frame]
                     if len(recent_audio) > 0:
-                        energy = np.sqrt(np.mean(recent_audio ** 2))
+                        # Calculate energy with error handling for zero/nan values
+                        with np.errstate(invalid='ignore'):
+                            squared = recent_audio ** 2
+                            mean_squared = np.mean(squared)
+                            energy = np.sqrt(mean_squared) if mean_squared > 0 else 0
                         
                         if energy < 100:  # Silence threshold
                             silence_duration += check_interval

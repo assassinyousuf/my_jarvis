@@ -1,0 +1,28 @@
+[MASTER]
+ignore=CVS,.venv,venv,browser_data,vision_debug,models,data,offline-ai-assistant
+jobs=4
+persistent=yes
+suggestion-mode=yes
+
+[MESSAGES CONTROL]
+disable=C0114,C0115,C0116,  # Missing docstrings
+        W0511,  # TODOs
+        C0103,  # Invalid name
+        R0913,  # Too many arguments
+        R0912,  # Too many branches
+        R0915,  # Too many statements
+        W1203,  # Use lazy % formatting
+        C0302,  # Too many lines
+        R0902,  # Too many instance attributes
+        R0914,  # Too many local variables
+
+[FORMAT]
+max-line-length=120
+indent-string='    '
+
+[BASIC]
+good-names=i,j,k,x,y,w,h,id,_
+
+[DESIGN]
+max-attributes=15
+max-args=10

@@ -599,8 +599,52 @@ class FuturisticGUI:
         self.status_indicator.itemconfig(self.status_circle, fill=color)
     
     def confirm_action(self, message: str) -> bool:
-        """Confirmation dialog"""
-        return messagebox.askyesno("⚡ JARVIS - Confirm Action", message)
+        """Voice-triggered confirmation dialog"""
+        try:
+            # Try voice confirmation first
+            from voice_system_advanced import get_voice_system, VOICE_AVAILABLE
+            
+            if VOICE_AVAILABLE:
+                voice_system = get_voice_system()
+                
+                # Speak the confirmation request
+                voice_system.speak(message)
+                voice_system.speak("Say yes to confirm, or no to cancel.")
+                
+                # Listen for response
+                self.add_message("JARVIS", "🎤 Listening for confirmation...", "assistant")
+                response = voice_system.listen()
+                
+                if response:
+                    response_lower = response.lower().strip()
+                    self.add_message("USER", f"🎤 {response}", "user")
+                    
+                    # Check for affirmative responses
+                    yes_words = ['yes', 'yeah', 'yep', 'sure', 'okay', 'ok', 'confirm', 'proceed', 'continue', 'do it', 'go ahead']
+                    no_words = ['no', 'nope', 'cancel', 'stop', 'don\'t', 'abort', 'negative']
+                    
+                    if any(word in response_lower for word in yes_words):
+                        voice_system.speak("Confirmed. Proceeding.")
+                        return True
+                    elif any(word in response_lower for word in no_words):
+                        voice_system.speak("Cancelled.")
+                        return False
+                    else:
+                        voice_system.speak("I didn't understand. Please use the dialog.")
+                        return messagebox.askyesno("⚡ JARVIS - Confirm Action", message)
+                else:
+                    # No voice input, fall back to dialog
+                    voice_system.speak("No response heard. Using dialog.")
+                    return messagebox.askyesno("⚡ JARVIS - Confirm Action", message)
+            else:
+                # Voice not available, use dialog
+                return messagebox.askyesno("⚡ JARVIS - Confirm Action", message)
+                
+        except Exception as e:
+            # Fallback to GUI dialog on any error
+            import logging
+            logging.getLogger(__name__).warning(f"Voice confirmation failed: {e}")
+            return messagebox.askyesno("⚡ JARVIS - Confirm Action", message)
     
     def set_voice_callback(self, callback: Callable):
         """Set voice callback"""

@@ -104,39 +104,4 @@ class PlaywrightWhatsApp:
         logger.error("❌ WhatsApp WEB disabled - use desktop app ONLY")
         logger.error("❌ Playwright WhatsApp functionality disabled by policy")
         return False
-                
-                # Wait for QR code scan
-                logger.info("Waiting for WhatsApp to load (scan QR if needed)...")
-                page.wait_for_timeout(15000)
-                
-                # Search contact
-                logger.info(f"Searching for contact: {contact_name}")
-                page.keyboard.press("Control+F")
-                page.wait_for_timeout(1000)
-                
-                page.keyboard.type(contact_name, delay=100)
-                page.wait_for_timeout(2000)
-                
-                page.keyboard.press("Enter")
-                page.wait_for_timeout(3000)
-                
-                # Type message
-                logger.info(f"Typing message: {message}")
-                page.keyboard.type(message, delay=50)
-                page.wait_for_timeout(1000)
-                
-                # Send
-                page.keyboard.press("Enter")
-                logger.info("Message sent successfully")
-                
-                page.wait_for_timeout(2000)
-                browser.close()
-                
-                return True
-        
-        except PlaywrightTimeout as e:
-            logger.error(f"Timeout error: {e}")
-            return False
-        except Exception as e:
-            logger.error(f"Playwright error: {e}")
-            return False
+

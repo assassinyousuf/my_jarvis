@@ -8,10 +8,10 @@
     "confirmation_enabled": true
   },
   "usage_stats": {
-    "total_commands": 135,
+    "total_commands": 139,
     "favorite_commands": {
-      "chat": 31,
-      "send_message": 16,
+      "chat": 34,
+      "send_message": 17,
       "screenshot": 6,
       "list_windows": 1,
       "search_files": 3,
@@ -26,8 +26,8 @@
       "close_app": 2
     },
     "last_used": {
-      "chat": "2025-12-19T22:33:17.670927",
-      "send_message": "2025-12-19T22:13:30.654967",
+      "chat": "2025-12-19T22:48:00.319764",
+      "send_message": "2025-12-19T22:48:21.933936",
       "screenshot": "2025-12-17T12:11:08.521406",
       "list_windows": "2025-12-16T05:51:54.052409",
       "search_files": "2025-12-17T13:52:57.629481",
@@ -50,14 +50,14 @@
   },
   "history": {
     "recent_contacts": [
-      "",
       "president",
       "mail",
       "ammu",
       "you",
       "mursalin",
       "nabil",
-      "Nabil"
+      "Nabil",
+      ""
     ],
     "frequent_apps": [
       "messenger",
@@ -71,5 +71,5 @@
     ]
   },
   "created_at": "2025-12-16T05:27:23.952218",
-  "last_updated": "2025-12-19T22:33:17.670939"
+  "last_updated": "2025-12-19T22:48:23.367822"
 }
