@@ -1,0 +1,31 @@
+# Offline Personal AI Assistant - Requirements
+# Python 3.8+ required
+
+# Core dependencies
+requests>=2.31.0
+pyautogui>=0.9.54
+playwright>=1.40.0
+
+# Voice recognition and TTS
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+pyaudio>=0.2.13
+
+# Computer vision and gesture recognition
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+Pillow>=10.0.0
+
+# Optional: For future RAG/document search
+# sentence-transformers>=2.2.2
+# faiss-cpu>=1.7.4
+
+# Optional: For FastAPI web interface (future feature)
+# fastapi>=0.104.0
+# uvicorn>=0.24.0
+# pydantic>=2.5.0
+
+# Development tools
+# pytest>=7.4.0
+# black>=23.0.0
+# pylint>=3.0.0

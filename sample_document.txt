@@ -1,0 +1,24 @@
+# Sample Document for Testing
+
+This is a test document to demonstrate the file attachment feature.
+
+## Key Points:
+1. The AI assistant can now read files
+2. Supported formats include text, code, PDF, Word, Excel, and images
+3. Files are automatically processed and included in the context
+
+## Example Tasks:
+- "Summarize this document"
+- "Find all the important points"
+- "Translate this to Spanish"
+- "Extract email addresses"
+- "Count the words"
+
+## Data:
+Name: John Doe
+Email: john.doe@example.com
+Phone: (555) 123-4567
+Address: 123 Main St, Anytown, USA
+
+---
+This document was created on December 17, 2025 for testing purposes.

@@ -1,0 +1,75 @@
+{
+  "contacts": {},
+  "aliases": {},
+  "preferences": {
+    "preferred_browser": "chrome",
+    "preferred_messaging": "messenger",
+    "message_style": "casual",
+    "confirmation_enabled": true
+  },
+  "usage_stats": {
+    "total_commands": 135,
+    "favorite_commands": {
+      "chat": 31,
+      "send_message": 16,
+      "screenshot": 6,
+      "list_windows": 1,
+      "search_files": 3,
+      "open_app": 18,
+      "error": 8,
+      "read_screen": 2,
+      "web_search": 3,
+      "learn_about": 7,
+      "execute_goal": 30,
+      "fetch_page": 4,
+      "find_username": 4,
+      "close_app": 2
+    },
+    "last_used": {
+      "chat": "2025-12-19T22:33:17.670927",
+      "send_message": "2025-12-19T22:13:30.654967",
+      "screenshot": "2025-12-17T12:11:08.521406",
+      "list_windows": "2025-12-16T05:51:54.052409",
+      "search_files": "2025-12-17T13:52:57.629481",
+      "open_app": "2025-12-19T14:45:41.646386",
+      "error": "2025-12-19T21:50:35.805650",
+      "read_screen": "2025-12-17T03:58:34.304130",
+      "web_search": "2025-12-17T12:42:09.430975",
+      "learn_about": "2025-12-17T13:52:20.883803",
+      "execute_goal": "2025-12-19T15:16:09.573786",
+      "fetch_page": "2025-12-17T12:14:24.240337",
+      "find_username": "2025-12-17T14:03:50.010353",
+      "close_app": "2025-12-19T14:46:25.702848"
+    }
+  },
+  "permissions": {
+    "file_access": true,
+    "app_control": true,
+    "internet_access": true,
+    "system_control": false
+  },
+  "history": {
+    "recent_contacts": [
+      "",
+      "president",
+      "mail",
+      "ammu",
+      "you",
+      "mursalin",
+      "nabil",
+      "Nabil"
+    ],
+    "frequent_apps": [
+      "messenger",
+      "chore",
+      "mail",
+      "opera",
+      "youtube",
+      "chrome",
+      "google chrome",
+      "whatsapp"
+    ]
+  },
+  "created_at": "2025-12-16T05:27:23.952218",
+  "last_updated": "2025-12-19T22:33:17.670939"
+}
